@@ -97,8 +97,8 @@
     "hosting": "official-hosted",
     "tracked": {
       "kind": "commit",
-      "value": "e615c591355169c33a8122f450bf48cd41968aa3",
-      "publishedAt": "2026-11-23T21:19:36Z"
+      "value": "38cfad66de2061f829caabcf4da30ae2fce6e379",
+      "publishedAt": "2026-11-30T08:03:00Z"
     },
     "defaultBranch": "develop",
     "destinationType": "application",
@@ -177,8 +177,8 @@
     "hosting": "external-service",
     "tracked": {
       "kind": "release",
-      "value": "2026.11.0",
-      "publishedAt": "2026-11-23T12:26:22Z"
+      "value": "2026.11.1",
+      "publishedAt": "2026-11-30T11:15:27Z"
     },
     "defaultBranch": "main",
     "destinationType": "external service",
@@ -500,8 +500,8 @@
     "hosting": "official-hosted",
     "tracked": {
       "kind": "release",
-      "value": "wasm-v2.37.0",
-      "publishedAt": "2026-11-01T09:22:59Z"
+      "value": "wasm-v2.38.0",
+      "publishedAt": "2026-11-30T13:25:31Z"
     },
     "defaultBranch": "main",
     "destinationType": "documentation",
