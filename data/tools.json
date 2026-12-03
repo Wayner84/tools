@@ -401,8 +401,8 @@
     "hosting": "external-service",
     "tracked": {
       "kind": "release",
-      "value": "v5.6.2",
-      "publishedAt": "2026-11-20T13:17:01Z"
+      "value": "v5.7.0",
+      "publishedAt": "2026-12-02T13:52:33Z"
     },
     "defaultBranch": "main",
     "destinationType": "external service",
@@ -526,8 +526,8 @@
     "hosting": "wayne-hosted",
     "tracked": {
       "kind": "release",
-      "value": "v32.7.10",
-      "publishedAt": "2026-11-30T18:26:16Z"
+      "value": "v32.8.0",
+      "publishedAt": "2026-12-02T20:41:10Z"
     },
     "defaultBranch": "dev",
     "destinationType": "application",
