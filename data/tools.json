@@ -97,8 +97,8 @@
     "hosting": "official-hosted",
     "tracked": {
       "kind": "commit",
-      "value": "03fd248f325d7f4e4f22a40a6d143416d40a1525",
-      "publishedAt": "2026-11-30T22:39:46Z"
+      "value": "a55881ce9261ee714bce1aeb47f2eb1d13e9ba6b",
+      "publishedAt": "2026-12-03T23:24:02Z"
     },
     "defaultBranch": "develop",
     "destinationType": "application",
