@@ -574,8 +574,8 @@
     "hosting": "official-hosted",
     "tracked": {
       "kind": "commit",
-      "value": "6ddd8b7612fd59b60fdf8db06f7d49967512c3b0",
-      "publishedAt": "2026-11-28T05:07:59Z"
+      "value": "c87214e1054b988fd8d46187d63b35db4e976ca4",
+      "publishedAt": "2026-12-04T07:30:55Z"
     },
     "defaultBranch": "main",
     "destinationType": "reference",
