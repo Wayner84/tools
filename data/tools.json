@@ -97,8 +97,8 @@
     "hosting": "official-hosted",
     "tracked": {
       "kind": "commit",
-      "value": "d65e919b59f2e96d54a4511d03059152122cdc83",
-      "publishedAt": "2026-12-10T15:24:02Z"
+      "value": "fbdf292e9eea474133a1c0969a54c3221a3651aa",
+      "publishedAt": "2026-12-16T06:27:30Z"
     },
     "defaultBranch": "develop",
     "destinationType": "application",
@@ -500,8 +500,8 @@
     "hosting": "official-hosted",
     "tracked": {
       "kind": "release",
-      "value": "wasm-v2.38.1",
-      "publishedAt": "2026-12-08T13:24:56Z"
+      "value": "wasm-v2.38.2",
+      "publishedAt": "2026-12-16T10:52:59Z"
     },
     "defaultBranch": "main",
     "destinationType": "documentation",
