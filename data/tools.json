@@ -526,8 +526,8 @@
     "hosting": "wayne-hosted",
     "tracked": {
       "kind": "release",
-      "value": "v33.0.2",
-      "publishedAt": "2026-12-18T10:08:36Z"
+      "value": "v33.0.3",
+      "publishedAt": "2026-12-18T16:20:30Z"
     },
     "defaultBranch": "dev",
     "destinationType": "application",
